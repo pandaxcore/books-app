@@ -1,0 +1,287 @@
+[
+    {
+        "model": "books.author",
+        "pk": 1,
+        "fields": {
+            "full_name": "J. R. R. Tolkien"
+        }
+    },
+    {
+        "model": "books.author",
+        "pk": 2,
+        "fields": {
+            "full_name": "J. K. Rowling"
+        }
+    },
+    {
+        "model": "books.author",
+        "pk": 3,
+        "fields": {
+            "full_name": "George R. R. Martin"
+        }
+    },
+    {
+        "model": "books.author",
+        "pk": 4,
+        "fields": {
+            "full_name": "C. S. Lewis"
+        }
+    },
+    {
+        "model": "books.author",
+        "pk": 5,
+        "fields": {
+            "full_name": "Agatha Christie"
+        }
+    },
+    {
+        "model": "books.author",
+        "pk": 6,
+        "fields": {
+            "full_name": "Stephen King"
+        }
+    },
+    {
+        "model": "books.author",
+        "pk": 7,
+        "fields": {
+            "full_name": "Isaac Asimov"
+        }
+    },
+    {
+        "model": "books.author",
+        "pk": 8,
+        "fields": {
+            "full_name": "Arthur Conan Doyle"
+        }
+    },
+    {
+        "model": "books.author",
+        "pk": 9,
+        "fields": {
+            "full_name": "Leo Tolstoy"
+        }
+    },
+    {
+        "model": "books.author",
+        "pk": 10,
+        "fields": {
+            "full_name": "Fyodor Dostoevsky"
+        }
+    },
+    {
+        "model": "books.booktype",
+        "pk": 1,
+        "fields": {
+            "title": "Fantasy"
+        }
+    },
+    {
+        "model": "books.booktype",
+        "pk": 2,
+        "fields": {
+            "title": "Adventure"
+        }
+    },
+    {
+        "model": "books.booktype",
+        "pk": 3,
+        "fields": {
+            "title": "Mystery"
+        }
+    },
+    {
+        "model": "books.booktype",
+        "pk": 4,
+        "fields": {
+            "title": "Horror"
+        }
+    },
+    {
+        "model": "books.booktype",
+        "pk": 5,
+        "fields": {
+            "title": "Classic"
+        }
+    },
+    {
+        "model": "books.originaltitle",
+        "pk": 1,
+        "fields": {
+            "title": "The Hobbit: There and Back Again"
+        }
+    },
+    {
+        "model": "books.book",
+        "pk": 1,
+        "fields": {
+            "title": "The Hobbit",
+            "original_title": 1,
+            "description": "A hobbit goes on an unexpected journey.",
+            "authors": [
+                1
+            ],
+            "book_types": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "model": "books.originaltitle",
+        "pk": 2,
+        "fields": {
+            "title": "Harry Potter and the Philosopher's Stone"
+        }
+    },
+    {
+        "model": "books.book",
+        "pk": 2,
+        "fields": {
+            "title": "Harry Potter and the Sorcerer's Stone",
+            "original_title": 2,
+            "description": "A boy discovers he is a wizard.",
+            "authors": [
+                2
+            ],
+            "book_types": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "model": "books.originaltitle",
+        "pk": 3,
+        "fields": {
+            "title": "A Game of Thrones"
+        }
+    },
+    {
+        "model": "books.book",
+        "pk": 3,
+        "fields": {
+            "title": "A Game of Thrones",
+            "original_title": 3,
+            "description": "Noble families fight for the Iron Throne.",
+            "authors": [
+                3
+            ],
+            "book_types": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "model": "books.originaltitle",
+        "pk": 4,
+        "fields": {
+            "title": "The Lion, the Witch and the Wardrobe"
+        }
+    },
+    {
+        "model": "books.book",
+        "pk": 4,
+        "fields": {
+            "title": "The Lion, the Witch and the Wardrobe",
+            "original_title": 4,
+            "description": "Children enter Narnia through a wardrobe.",
+            "authors": [
+                4
+            ],
+            "book_types": [
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "model": "books.originaltitle",
+        "pk": 5,
+        "fields": {
+            "title": "Murder on the Orient Express"
+        }
+    },
+    {
+        "model": "books.book",
+        "pk": 5,
+        "fields": {
+            "title": "Murder on the Orient Express",
+            "original_title": 5,
+            "description": "Detective Poirot investigates a murder on a train.",
+            "authors": [
+                5
+            ],
+            "book_types": [
+                3
+            ]
+        }
+    },
+    {
+        "model": "books.originaltitle",
+        "pk": 6,
+        "fields": {
+            "title": "It"
+        }
+    },
+    {
+        "model": "books.book",
+        "pk": 6,
+        "fields": {
+            "title": "It",
+            "original_title": 6,
+            "description": "Children are haunted by an evil clown in Derry.",
+            "authors": [
+                6
+            ],
+            "book_types": [
+                4
+            ]
+        }
+    },
+    {
+        "model": "books.originaltitle",
+        "pk": 7,
+        "fields": {
+            "title": "Foundation"
+        }
+    },
+    {
+        "model": "books.book",
+        "pk": 7,
+        "fields": {
+            "title": "Foundation",
+            "original_title": 7,
+            "description": "A mathematician predicts the fall of the Galactic Empire.",
+            "authors": [
+                7
+            ],
+            "book_types": [
+                5
+            ]
+        }
+    },
+    {
+        "model": "books.originaltitle",
+        "pk": 8,
+        "fields": {
+            "title": "War and Peace"
+        }
+    },
+    {
+        "model": "books.book",
+        "pk": 8,
+        "fields": {
+            "title": "War and Peace",
+            "original_title": 8,
+            "description": "Epic tale of Russian society during the Napoleonic era.",
+            "authors": [
+                9
+            ],
+            "book_types": [
+                5
+            ]
+        }
+    }
+]

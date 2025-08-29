@@ -4,13 +4,22 @@ from django.db import models
 class OriginalTitle(models.Model):
     title = models.CharField(max_length=255)
 
+    def __str__(self):
+        return self.title
+
 
 class BookType(models.Model):
     title = models.CharField(max_length=255)
 
+    def __str__(self):
+        return self.title
+
 
 class Author(models.Model):
     full_name = models.CharField(max_length=255)
+
+    def __str__(self):
+        return self.full_name
 
 
 class Book(models.Model):
@@ -20,4 +29,6 @@ class Book(models.Model):
     description = models.TextField()
     authors = models.ManyToManyField(Author)
 
+    def __str__(self):
+        return self.title
 
