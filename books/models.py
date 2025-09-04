@@ -24,7 +24,7 @@ class Author(models.Model):
 
 class Book(models.Model):
     title = models.CharField(max_length=255)
-    original_title = models.OneToOneField(OriginalTitle, on_delete=models.CASCADE)
+    original_title = models.OneToOneField(OriginalTitle,  on_delete=models.CASCADE)
     book_types= models.ManyToManyField(BookType)
     description = models.TextField()
     authors = models.ManyToManyField(Author)
